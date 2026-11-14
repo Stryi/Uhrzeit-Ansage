@@ -80,7 +80,7 @@ fun AddEditRuleDialog(
                 modifier = Modifier
                     .fillMaxWidth()
                     .verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(16.dp)
+                verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 OutlinedTextField(
                     value = title,
@@ -129,11 +129,11 @@ fun AddEditRuleDialog(
                                     speechPattern = if (speechPattern.isBlank()) "{zeit}" else "$speechPattern {zeit}"
                                 }
                             },
-                            label = { Text("+ {zeit}", fontSize = 11.sp) }
+                            label = { Text("+ {zeit}", fontSize = 12.sp) }
                         )
                         AssistChip(
                             onClick = { speechPattern = AnnouncementRule.DEFAULT_SPEECH_PATTERN },
-                            label = { Text("Standard", fontSize = 11.sp) }
+                            label = { Text("Standard", fontSize = 12.sp) }
                         )
                     }
                 }
@@ -144,7 +144,7 @@ fun AddEditRuleDialog(
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.SemiBold
                     )
-                    Spacer(modifier = Modifier.height(6.dp))
+                    Spacer(modifier = Modifier.height(4.dp))
 
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -194,7 +194,7 @@ fun AddEditRuleDialog(
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.SemiBold
                     )
-                    Spacer(modifier = Modifier.height(4.dp))
+                    Spacer(modifier = Modifier.height(2.dp))
 
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
@@ -225,7 +225,7 @@ fun AddEditRuleDialog(
                         }
                     }
 
-                    Spacer(modifier = Modifier.height(12.dp))
+                    Spacer(modifier = Modifier.height(8.dp))
 
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -266,7 +266,7 @@ fun AddEditRuleDialog(
                             style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.SemiBold
                         )
-                        Spacer(modifier = Modifier.height(6.dp))
+                        Spacer(modifier = Modifier.height(2.dp))
 
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
@@ -284,7 +284,7 @@ fun AddEditRuleDialog(
                             ExposedDropdownMenuBox(
                                 expanded = intervalDropdownExpanded,
                                 onExpandedChange = { intervalDropdownExpanded = !intervalDropdownExpanded },
-                                modifier = Modifier.width(110.dp)
+                                modifier = Modifier.width(85.dp)
                             ) {
                                 OutlinedTextField(
                                     value = intervalMinutes.toString(),
@@ -293,7 +293,8 @@ fun AddEditRuleDialog(
                                     trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = intervalDropdownExpanded) },
                                     modifier = Modifier
                                         .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable)
-                                        .fillMaxWidth(),
+                                        .fillMaxWidth()
+                                        .height(48.dp),
                                     shape = RoundedCornerShape(12.dp)
                                 )
 
@@ -373,7 +374,7 @@ private fun TimeDropdownPicker(
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
-        Spacer(modifier = Modifier.height(4.dp))
+        Spacer(modifier = Modifier.height(2.dp))
 
         ExposedDropdownMenuBox(
             expanded = expanded,
@@ -386,7 +387,8 @@ private fun TimeDropdownPicker(
                 trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded) },
                 modifier = Modifier
                     .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable)
-                    .fillMaxWidth(),
+                    .fillMaxWidth()
+                    .height(48.dp),
                 shape = RoundedCornerShape(12.dp)
             )
 

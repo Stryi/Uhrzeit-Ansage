@@ -130,14 +130,15 @@ fun RuleCard(
                             Icon(
                                 imageVector = Icons.Default.Timer,
                                 contentDescription = null,
-                                modifier = Modifier.size(14.dp),
+                                modifier = Modifier.size(18.dp),
                                 tint = MaterialTheme.colorScheme.onPrimaryContainer
                             )
                             Spacer(modifier = Modifier.width(4.dp))
                             Text(
                                 text = "alle ${rule.intervalMinutes} Min.",
-                                style = MaterialTheme.typography.labelMedium,
+                                //style = MaterialTheme.typography.labelMedium,
                                 fontWeight = FontWeight.Medium,
+                                fontSize = 18.sp,
                                 color = MaterialTheme.colorScheme.onPrimaryContainer
                             )
                         }
