@@ -199,7 +199,9 @@ fun AddEditRuleDialog(
                     Column {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
-                            modifier = Modifier.clickable { isTimeRangeMode = true }
+                            modifier = Modifier
+                                .height(32.dp)
+                                .clickable { isTimeRangeMode = true }
                         ) {
                             RadioButton(
                                 selected = isTimeRangeMode,
@@ -211,7 +213,9 @@ fun AddEditRuleDialog(
 
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
-                            modifier = Modifier.clickable { isTimeRangeMode = false }
+                            modifier = Modifier
+                                .height(32.dp)
+                                .clickable { isTimeRangeMode = false }
                         ) {
                             RadioButton(
                                 selected = !isTimeRangeMode,
@@ -222,7 +226,7 @@ fun AddEditRuleDialog(
                         }
                     }
 
-                    Spacer(modifier = Modifier.height(8.dp))
+                    Spacer(modifier = Modifier.height(4.dp))
 
                     Row(
                         modifier = Modifier.fillMaxWidth(),
