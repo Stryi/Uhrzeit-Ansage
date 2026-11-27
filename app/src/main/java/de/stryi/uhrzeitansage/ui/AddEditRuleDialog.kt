@@ -118,10 +118,10 @@ fun AddEditRuleDialog(
                                 Icon(
                                     imageVector = Icons.Default.VolumeUp,
                                     contentDescription = null,
-                                    modifier = Modifier.size(16.dp)
+                                    modifier = Modifier.size(24.dp)
                                 )
                             },
-                            label = { Text("Anhören", fontSize = 12.sp, fontWeight = FontWeight.Bold) }
+                            label = { Text("", fontSize = 12.sp, fontWeight = FontWeight.Bold) }
                         )
                         AssistChip(
                             onClick = {
@@ -196,10 +196,7 @@ fun AddEditRuleDialog(
                     )
                     Spacer(modifier = Modifier.height(2.dp))
 
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(16.dp)
-                    ) {
+                    Column {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
                             modifier = Modifier.clickable { isTimeRangeMode = true }
@@ -221,7 +218,7 @@ fun AddEditRuleDialog(
                                 onClick = { isTimeRangeMode = false }
                             )
                             Spacer(modifier = Modifier.width(4.dp))
-                            Text("Uhrzeit")
+                            Text("Feste Uhrzeit")
                         }
                     }
 
