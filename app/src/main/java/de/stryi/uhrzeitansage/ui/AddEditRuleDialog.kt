@@ -281,17 +281,18 @@ fun AddEditRuleDialog(
                             ExposedDropdownMenuBox(
                                 expanded = intervalDropdownExpanded,
                                 onExpandedChange = { intervalDropdownExpanded = !intervalDropdownExpanded },
-                                modifier = Modifier.width(85.dp)
+                                modifier = Modifier.width(115.dp)
                             ) {
                                 OutlinedTextField(
                                     value = intervalMinutes.toString(),
                                     onValueChange = {},
                                     readOnly = true,
+                                    singleLine = true,
                                     trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = intervalDropdownExpanded) },
                                     modifier = Modifier
                                         .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable)
                                         .fillMaxWidth()
-                                        .height(48.dp),
+                                        .height(56.dp),
                                     shape = RoundedCornerShape(12.dp)
                                 )
 
@@ -381,11 +382,12 @@ private fun TimeDropdownPicker(
                 value = TimeFormatter.formatTimeString(hour, minute),
                 onValueChange = {},
                 readOnly = true,
+                singleLine = true,
                 trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded) },
                 modifier = Modifier
                     .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable)
                     .fillMaxWidth()
-                    .height(48.dp),
+                    .height(56.dp),
                 shape = RoundedCornerShape(12.dp)
             )
 
