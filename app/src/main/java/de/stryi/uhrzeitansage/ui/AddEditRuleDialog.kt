@@ -1,5 +1,6 @@
 package de.stryi.uhrzeitansage.ui
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -7,8 +8,10 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
@@ -16,6 +19,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.AssistChip
@@ -28,8 +32,11 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.TimePicker
+import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -47,7 +54,6 @@ import androidx.compose.ui.unit.sp
 import de.stryi.uhrzeitansage.model.AnnouncementRule
 import de.stryi.uhrzeitansage.model.DayOfWeekInfo
 import de.stryi.uhrzeitansage.util.TimeFormatter
-import kotlin.math.abs
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -235,7 +241,7 @@ fun AddEditRuleDialog(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
-                        TimeDropdownPicker(
+                        TimePickerControl(
                             label = if (isTimeRangeMode) "Von" else "Uhrzeit",
                             hour = startHour,
                             minute = startMinute,
@@ -249,7 +255,7 @@ fun AddEditRuleDialog(
                         if (isTimeRangeMode) {
                             Spacer(modifier = Modifier.width(12.dp))
 
-                            TimeDropdownPicker(
+                            TimePickerControl(
                                 label = "Bis",
                                 hour = endHour,
                                 minute = endMinute,
@@ -384,41 +390,14 @@ fun AddEditRuleDialog(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun TimeDropdownPicker(
+private fun TimePickerControl(
     label: String,
     hour: Int,
     minute: Int,
     onTimeSelected: (Int, Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    var expanded by remember { mutableStateOf(false) }
-    val scrollState = rememberScrollState()
-
-    val timeOptions = remember {
-        buildList {
-            for (h in 0..23) {
-                for (m in 0..55 step 5) {
-                    add(h to m)
-                }
-            }
-        }
-    }
-    val selectedIndex = remember(hour, minute) {
-        val exactIndex = timeOptions.indexOfFirst { it.first == hour && it.second == minute }
-        if (exactIndex != -1) {
-            exactIndex
-        } else {
-            timeOptions.indexOfFirst { it.first == hour && abs(it.second - minute) < 5 }.coerceAtLeast(0)
-        }
-    }
-    val density = LocalDensity.current
-    val itemHeightPx = with(density) { 48.dp.roundToPx() }
-
-    LaunchedEffect(expanded) {
-        if (expanded && selectedIndex > 0) {
-            scrollState.scrollTo(selectedIndex * itemHeightPx)
-        }
-    }
+    var showDialog by remember { mutableStateOf(false) }
 
     Column(modifier = modifier) {
         Text(
@@ -426,48 +405,78 @@ private fun TimeDropdownPicker(
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
-        Spacer(modifier = Modifier.height(2.dp))
+        Spacer(modifier = Modifier.height(4.dp))
 
-        ExposedDropdownMenuBox(
-            expanded = expanded,
-            onExpandedChange = { expanded = !expanded }
+        Surface(
+            onClick = { showDialog = true },
+            shape = RoundedCornerShape(12.dp),
+            color = MaterialTheme.colorScheme.surfaceVariant,
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(56.dp)
         ) {
-            OutlinedTextField(
-                value = TimeFormatter.formatTimeString(hour, minute),
-                onValueChange = {},
-                readOnly = true,
-                singleLine = true,
-                trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded) },
+            Row(
                 modifier = Modifier
-                    .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable)
-                    .fillMaxWidth()
-                    .height(56.dp),
-                shape = RoundedCornerShape(12.dp)
-            )
-
-            ExposedDropdownMenu(
-                expanded = expanded,
-                onDismissRequest = { expanded = false },
-                scrollState = scrollState,
-                modifier = Modifier.height(240.dp)
+                    .fillMaxSize()
+                    .padding(horizontal = 16.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                timeOptions.forEach { (h, m) ->
-                    val isSelected = h == hour && m == minute
-                    DropdownMenuItem(
-                        text = {
-                            Text(
-                                text = TimeFormatter.formatTimeString(h, m),
-                                fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal,
-                                color = if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
-                            )
-                        },
-                        onClick = {
-                            onTimeSelected(h, m)
-                            expanded = false
-                        }
-                    )
-                }
+                Text(
+                    text = TimeFormatter.formatTimeString(hour, minute),
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+                Icon(
+                    imageVector = Icons.Default.Schedule,
+                    contentDescription = label,
+                    tint = MaterialTheme.colorScheme.primary
+                )
             }
         }
+    }
+
+    if (showDialog) {
+        val timePickerState = rememberTimePickerState(
+            initialHour = hour,
+            initialMinute = minute,
+            is24Hour = true
+        )
+
+        AlertDialog(
+            onDismissRequest = { showDialog = false },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        onTimeSelected(timePickerState.hour, timePickerState.minute)
+                        showDialog = false
+                    }
+                ) {
+                    Text("OK", fontWeight = FontWeight.Bold)
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDialog = false }) {
+                    Text("Abbrechen")
+                }
+            },
+            title = {
+                Text(
+                    text = "$label auswählen",
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold
+                )
+            },
+            text = {
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    TimePicker(state = timePickerState)
+                }
+            }
+        )
     }
 }
