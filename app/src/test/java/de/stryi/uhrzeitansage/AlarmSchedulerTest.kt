@@ -29,6 +29,25 @@ class AlarmSchedulerTest {
     }
 
     @Test
+    fun testIsRuleMatching_endTimeNotMatchingInterval() {
+        val rule = AnnouncementRule(
+            enabled = true,
+            daysOfWeek = setOf(1),
+            startHour = 10,
+            startMinute = 0,
+            endHour = 10,
+            endMinute = 20,
+            intervalMinutes = 15
+        )
+
+        assertTrue(AlarmScheduler.isRuleMatching(rule, dayOfWeek = 1, hour = 10, minute = 0))
+        assertTrue(AlarmScheduler.isRuleMatching(rule, dayOfWeek = 1, hour = 10, minute = 15))
+        assertTrue(AlarmScheduler.isRuleMatching(rule, dayOfWeek = 1, hour = 10, minute = 20))
+        assertFalse(AlarmScheduler.isRuleMatching(rule, dayOfWeek = 1, hour = 10, minute = 10))
+        assertFalse(AlarmScheduler.isRuleMatching(rule, dayOfWeek = 1, hour = 10, minute = 21))
+    }
+
+    @Test
     fun testIsRuleMatching_overnightRange() {
         val rule = AnnouncementRule(
             enabled = true,

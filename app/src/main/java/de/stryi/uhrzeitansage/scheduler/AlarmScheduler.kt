@@ -119,6 +119,8 @@ object AlarmScheduler {
 
         if (!inTimeRange) return false
 
+        if (currentMins == endMins) return true
+
         val offsetMins = if (!isOvernight) {
             currentMins - startMins
         } else {
