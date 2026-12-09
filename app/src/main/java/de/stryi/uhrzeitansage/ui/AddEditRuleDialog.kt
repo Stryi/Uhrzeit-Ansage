@@ -47,6 +47,7 @@ import androidx.compose.ui.unit.sp
 import de.stryi.uhrzeitansage.model.AnnouncementRule
 import de.stryi.uhrzeitansage.model.DayOfWeekInfo
 import de.stryi.uhrzeitansage.util.TimeFormatter
+import kotlin.math.abs
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -396,14 +397,19 @@ private fun TimeDropdownPicker(
     val timeOptions = remember {
         buildList {
             for (h in 0..23) {
-                for (m in listOf(0, 15, 30, 45)) {
+                for (m in 0..55 step 5) {
                     add(h to m)
                 }
             }
         }
     }
     val selectedIndex = remember(hour, minute) {
-        timeOptions.indexOfFirst { it.first == hour && it.second == minute }.coerceAtLeast(0)
+        val exactIndex = timeOptions.indexOfFirst { it.first == hour && it.second == minute }
+        if (exactIndex != -1) {
+            exactIndex
+        } else {
+            timeOptions.indexOfFirst { it.first == hour && abs(it.second - minute) < 5 }.coerceAtLeast(0)
+        }
     }
     val density = LocalDensity.current
     val itemHeightPx = with(density) { 48.dp.roundToPx() }
