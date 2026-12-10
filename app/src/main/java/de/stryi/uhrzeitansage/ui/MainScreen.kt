@@ -29,6 +29,7 @@ import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.VolumeDown
 import androidx.compose.material.icons.filled.VolumeMute
 import androidx.compose.material.icons.filled.VolumeUp
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -43,6 +44,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -82,6 +84,7 @@ fun MainScreen(
     val volume by viewModel.volume.collectAsState()
 
     var editingRule by remember { mutableStateOf<AnnouncementRule?>(null) }
+    var ruleToDelete by remember { mutableStateOf<AnnouncementRule?>(null) }
     var isAddDialogOpen by remember { mutableStateOf(false) }
     var isMenuExpanded by remember { mutableStateOf(false) }
     var isAboutDialogOpen by remember { mutableStateOf(false) }
@@ -395,12 +398,51 @@ fun MainScreen(
                             rule = rule,
                             onToggle = { viewModel.toggleRule(rule.id) },
                             onEdit = { editingRule = rule },
-                            onDelete = { viewModel.deleteRule(rule.id) }
+                            onDelete = { ruleToDelete = rule }
                         )
                     }
                 }
             }
         }
+    }
+
+    ruleToDelete?.let { rule ->
+        val ruleTitle = rule.title.ifBlank { "Zeitansage" }
+        AlertDialog(
+            onDismissRequest = { ruleToDelete = null },
+            title = {
+                Text(
+                    text = "Zeitansage löschen",
+                    fontWeight = FontWeight.Bold
+                )
+            },
+            text = {
+                Text(
+                    text = "Möchtest du „$ruleTitle“ tatsächlich löschen?"
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        viewModel.deleteRule(rule.id)
+                        ruleToDelete = null
+                    }
+                ) {
+                    Text(
+                        text = "Löschen",
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.error
+                    )
+                }
+            },
+            dismissButton = {
+                TextButton(
+                    onClick = { ruleToDelete = null }
+                ) {
+                    Text("Abbrechen")
+                }
+            }
+        )
     }
 
     if (isAddDialogOpen) {
