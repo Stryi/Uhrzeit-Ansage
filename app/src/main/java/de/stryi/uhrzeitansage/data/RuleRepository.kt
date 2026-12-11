@@ -13,6 +13,7 @@ class RuleRepository(context: Context) {
     companion object {
         private const val KEY_RULES = "key_rules_list"
         private const val KEY_VOLUME = "key_speech_volume"
+        private const val DEFAULT_RULE_ID = "default_standard_ansage"
     }
 
     fun getVolume(): Float {
@@ -25,8 +26,12 @@ class RuleRepository(context: Context) {
     }
 
     fun getRules(): List<AnnouncementRule> {
-        val jsonString = prefs.getString(KEY_RULES, null) ?: return defaultRules()
-        if (jsonString.isBlank()) return defaultRules()
+        val jsonString = prefs.getString(KEY_RULES, null)
+        if (jsonString.isNullOrBlank()) {
+            val defaults = defaultRules()
+            saveRules(defaults)
+            return defaults
+        }
 
         return try {
             val jsonArray = JSONArray(jsonString)
@@ -38,7 +43,9 @@ class RuleRepository(context: Context) {
             rules
         } catch (e: Exception) {
             e.printStackTrace()
-            defaultRules()
+            val defaults = defaultRules()
+            saveRules(defaults)
+            defaults
         }
     }
 
@@ -76,6 +83,7 @@ class RuleRepository(context: Context) {
     private fun defaultRules(): List<AnnouncementRule> {
         return listOf(
             AnnouncementRule(
+                id = DEFAULT_RULE_ID,
                 title = "Standard Ansage",
                 enabled = true,
                 daysOfWeek = setOf(1, 2, 3, 4, 5, 6, 7), // Mo - So
