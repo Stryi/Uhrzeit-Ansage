@@ -3,8 +3,8 @@
 # min_api: 24
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: 38e6385896227d9a3433e15277922e86143bb79b49067aca73ee78fa1dc30744
-# pg_map_hash: SHA-256 38e6385896227d9a3433e15277922e86143bb79b49067aca73ee78fa1dc30744
+# pg_map_id: 43ae512cfb2971904cad377b52db43d7391343f26647a9cbe8a577c602b9679c
+# pg_map_hash: SHA-256 43ae512cfb2971904cad377b52db43d7391343f26647a9cbe8a577c602b9679c
 _COROUTINE.ArtificialStackFrames -> R8$$REMOVED$$CLASS$$0:
 # {"id":"sourceFile","fileName":"CoroutineDebugging.kt"}
 _COROUTINE.ArtificialStackFramesUnsafe -> cd:
@@ -194999,15 +194999,13 @@ androidx.lifecycle.ViewModelProvider -> ap1:
       # {"id":"com.android.tools.r8.residualsignature","signature":"(FFFFFF)V"}
     1:19:androidx.compose.ui.graphics.vector.PathBuilder androidx.compose.ui.graphics.vector.PathBuilder.curveToRelative(float,float,float,float,float,float):176:176 -> k
       # {"id":"com.android.tools.r8.residualsignature","signature":"(FFFFFF)V"}
-    1:3:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():78:78 -> l
-    4:45:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():81:81 -> l
-    46:58:void de.stryi.uhrzeitansage.model.AnnouncementRule.<init>(java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String,int,kotlin.jvm.internal.DefaultConstructorMarker):6:6 -> l
-    46:58:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():78 -> l
-    59:60:void de.stryi.uhrzeitansage.model.AnnouncementRule.<init>(java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String,int,kotlin.jvm.internal.DefaultConstructorMarker):15:15 -> l
-    59:60:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():78 -> l
-    61:71:void de.stryi.uhrzeitansage.model.AnnouncementRule.<init>(java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String,int,kotlin.jvm.internal.DefaultConstructorMarker):5:5 -> l
-    61:71:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():78 -> l
-    72:76:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():77:77 -> l
+    1:3:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():85:85 -> l
+    4:47:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():89:89 -> l
+    48:49:void de.stryi.uhrzeitansage.model.AnnouncementRule.<init>(java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String,int,kotlin.jvm.internal.DefaultConstructorMarker):15:15 -> l
+    48:49:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():85 -> l
+    50:62:void de.stryi.uhrzeitansage.model.AnnouncementRule.<init>(java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String,int,kotlin.jvm.internal.DefaultConstructorMarker):5:5 -> l
+    50:62:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():85 -> l
+    63:67:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.defaultRules():84:84 -> l
     1:4:androidx.lifecycle.ViewModel get(kotlin.reflect.KClass):92:92 -> m
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lhj;)Lwo1;"}
     5:6:java.lang.String kotlin.jvm.internal.ClassReference.getQualifiedName():15:15 -> m
@@ -195097,15 +195095,18 @@ androidx.lifecycle.ViewModelProvider -> ap1:
     74:93:androidx.compose.runtime.State androidx.compose.ui.text.platform.DefaultImpl.getFontLoadState():106 -> n
     94:94:void androidx.emoji2.text.EmojiCompat.registerInitCallback(androidx.emoji2.text.EmojiCompat$InitCallback):755:755 -> n
     94:94:androidx.compose.runtime.State androidx.compose.ui.text.platform.DefaultImpl.getFontLoadState():106 -> n
-    1:18:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():28:28 -> o
-    19:29:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():29:29 -> o
-    30:34:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():32:32 -> o
-    35:39:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():33:33 -> o
-    40:46:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():34:34 -> o
-    47:50:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():35:35 -> o
-    51:65:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():36:36 -> o
-    66:68:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():40:40 -> o
-    69:73:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():41:41 -> o
+    1:13:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():29:29 -> o
+    14:19:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():30:30 -> o
+    20:24:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():37:37 -> o
+    25:29:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():38:38 -> o
+    30:36:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():39:39 -> o
+    37:40:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():40:40 -> o
+    41:55:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():41:41 -> o
+    56:58:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():45:45 -> o
+    59:62:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():46:46 -> o
+    63:66:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():47:47 -> o
+    67:70:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():31:31 -> o
+    71:74:java.util.List de.stryi.uhrzeitansage.data.RuleRepository.getRules():32:32 -> o
     1:6:void androidx.core.view.SoftwareKeyboardControllerCompat$Impl20.hide():143:143 -> p
     7:12:void androidx.core.view.SoftwareKeyboardControllerCompat$Impl20.hide():144:144 -> p
     13:18:void androidx.core.view.SoftwareKeyboardControllerCompat$Impl20.hide():145:145 -> p
@@ -195126,26 +195127,26 @@ androidx.lifecycle.ViewModelProvider -> ap1:
     77:79:void androidx.compose.ui.graphics.drawscope.CanvasDrawScopeKt$asDrawTransform$1.inset(float,float,float,float):792:792 -> r
     80:82:void androidx.compose.ui.graphics.drawscope.CanvasDrawScopeKt$asDrawTransform$1.inset(float,float,float,float):733:733 -> r
     83:86:void androidx.compose.ui.graphics.drawscope.CanvasDrawScopeKt$asDrawTransform$1.inset(float,float,float,float):734:734 -> r
-    1:6:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):112:112 -> s
+    1:6:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):120:120 -> s
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lorg/json/JSONObject;)Lub;"}
-    7:14:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):113:113 -> s
-    15:21:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):114:114 -> s
-    22:26:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):116:116 -> s
-    27:35:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):117:117 -> s
-    36:42:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):119:119 -> s
-    43:56:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):120:120 -> s
-    57:101:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):123:123 -> s
-    102:109:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):126:126 -> s
-    110:115:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):127:127 -> s
-    116:123:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):128:128 -> s
-    124:129:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):129:129 -> s
-    130:137:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):130:130 -> s
-    138:145:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):131:131 -> s
-    146:147:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):133:133 -> s
-    148:150:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):134:134 -> s
-    151:153:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):135:135 -> s
-    154:157:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):143:143 -> s
-    158:161:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):133:133 -> s
+    7:14:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):121:121 -> s
+    15:21:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):122:122 -> s
+    22:26:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):124:124 -> s
+    27:35:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):125:125 -> s
+    36:42:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):127:127 -> s
+    43:56:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):128:128 -> s
+    57:101:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):131:131 -> s
+    102:109:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):134:134 -> s
+    110:115:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):135:135 -> s
+    116:123:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):136:136 -> s
+    124:129:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):137:137 -> s
+    130:137:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):138:138 -> s
+    138:145:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):139:139 -> s
+    146:147:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):141:141 -> s
+    148:150:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):142:142 -> s
+    151:153:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):143:143 -> s
+    154:157:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):151:151 -> s
+    158:161:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.data.RuleRepository.jsonObjectToRule(org.json.JSONObject):141:141 -> s
     1:13:androidx.compose.ui.graphics.vector.PathBuilder androidx.compose.ui.graphics.vector.PathBuilder.lineTo(float,float):66:66 -> t
       # {"id":"com.android.tools.r8.residualsignature","signature":"(FF)V"}
     11:20:java.lang.String androidx.compose.ui.node.DepthSortedSet.toString():117:117 -> toString
@@ -195225,90 +195226,89 @@ androidx.lifecycle.ViewModelProvider -> ap1:
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lzd0;)Z"}
     9:11:boolean androidx.compose.ui.node.DepthSortedSet.remove(androidx.compose.ui.node.LayoutNode):279:279 -> y
     12:20:boolean androidx.compose.ui.node.DepthSortedSet.remove(androidx.compose.ui.node.LayoutNode):78:78 -> y
-    1:5:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):46:46 -> z
-      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/util/ArrayList;)V"}
-    6:20:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):47:47 -> z
-    21:25:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):92:92 -> z
-    21:25:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    26:27:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):93:93 -> z
-    26:27:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    28:29:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getId():6:6 -> z
-    28:29:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):93 -> z
+    1:5:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):53:53 -> z
+    6:21:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):54:54 -> z
+    22:26:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):100:100 -> z
+    22:26:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    27:28:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):101:101 -> z
+    27:28:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    29:30:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getId():6:6 -> z
+    29:30:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):101 -> z
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    28:29:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    30:32:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):93:93 -> z
-    30:32:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    33:34:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):94:94 -> z
-    33:34:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    35:36:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getTitle():7:7 -> z
-    35:36:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):94 -> z
-    35:36:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    37:39:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):94:94 -> z
-    37:39:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    40:41:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):95:95 -> z
-    40:41:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    42:43:boolean de.stryi.uhrzeitansage.model.AnnouncementRule.getEnabled():8:8 -> z
-    42:43:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):95 -> z
-    42:43:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    44:46:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):95:95 -> z
-    44:46:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    47:51:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):97:97 -> z
-    47:51:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    52:53:java.util.Set de.stryi.uhrzeitansage.model.AnnouncementRule.getDaysOfWeek():9:9 -> z
-    52:53:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):98 -> z
-    52:53:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    54:55:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):98:98 -> z
-    54:55:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    56:75:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):163:163 -> z
-    56:75:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    76:79:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):98:98 -> z
-    76:79:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    80:84:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):99:99 -> z
-    80:84:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    85:86:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):101:101 -> z
-    85:86:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    87:88:int de.stryi.uhrzeitansage.model.AnnouncementRule.getStartHour():10:10 -> z
-    87:88:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):101 -> z
-    87:88:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    89:91:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):101:101 -> z
-    89:91:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    92:93:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):102:102 -> z
-    92:93:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    94:95:int de.stryi.uhrzeitansage.model.AnnouncementRule.getStartMinute():11:11 -> z
-    94:95:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):102 -> z
-    94:95:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    96:98:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):102:102 -> z
-    96:98:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    99:100:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):103:103 -> z
-    99:100:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    101:102:int de.stryi.uhrzeitansage.model.AnnouncementRule.getEndHour():12:12 -> z
-    101:102:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):103 -> z
-    101:102:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    103:105:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):103:103 -> z
-    103:105:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    106:107:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):104:104 -> z
-    106:107:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    108:109:int de.stryi.uhrzeitansage.model.AnnouncementRule.getEndMinute():13:13 -> z
-    108:109:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):104 -> z
-    108:109:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    110:112:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):104:104 -> z
-    110:112:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    113:114:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):105:105 -> z
-    113:114:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    115:116:int de.stryi.uhrzeitansage.model.AnnouncementRule.getIntervalMinutes():14:14 -> z
-    115:116:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):105 -> z
-    115:116:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    117:119:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):105:105 -> z
-    117:119:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    120:121:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):106:106 -> z
-    120:121:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    122:123:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getSpeechPattern():15:15 -> z
-    122:123:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):106 -> z
-    122:123:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    124:126:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):106:106 -> z
-    124:126:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48 -> z
-    127:130:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):48:48 -> z
-    131:152:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):50:50 -> z
+    29:30:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    31:33:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):101:101 -> z
+    31:33:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    34:35:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):102:102 -> z
+    34:35:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    36:37:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getTitle():7:7 -> z
+    36:37:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):102 -> z
+    36:37:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    38:40:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):102:102 -> z
+    38:40:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    41:42:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):103:103 -> z
+    41:42:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    43:44:boolean de.stryi.uhrzeitansage.model.AnnouncementRule.getEnabled():8:8 -> z
+    43:44:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):103 -> z
+    43:44:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    45:47:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):103:103 -> z
+    45:47:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    48:52:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):105:105 -> z
+    48:52:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    53:54:java.util.Set de.stryi.uhrzeitansage.model.AnnouncementRule.getDaysOfWeek():9:9 -> z
+    53:54:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):106 -> z
+    53:54:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    55:56:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):106:106 -> z
+    55:56:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    57:76:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):171:171 -> z
+    57:76:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    77:80:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):106:106 -> z
+    77:80:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    81:85:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):107:107 -> z
+    81:85:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    86:87:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):109:109 -> z
+    86:87:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    88:89:int de.stryi.uhrzeitansage.model.AnnouncementRule.getStartHour():10:10 -> z
+    88:89:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):109 -> z
+    88:89:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    90:92:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):109:109 -> z
+    90:92:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    93:94:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):110:110 -> z
+    93:94:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    95:96:int de.stryi.uhrzeitansage.model.AnnouncementRule.getStartMinute():11:11 -> z
+    95:96:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):110 -> z
+    95:96:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    97:99:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):110:110 -> z
+    97:99:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    100:101:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):111:111 -> z
+    100:101:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    102:103:int de.stryi.uhrzeitansage.model.AnnouncementRule.getEndHour():12:12 -> z
+    102:103:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):111 -> z
+    102:103:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    104:106:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):111:111 -> z
+    104:106:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    107:108:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):112:112 -> z
+    107:108:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    109:110:int de.stryi.uhrzeitansage.model.AnnouncementRule.getEndMinute():13:13 -> z
+    109:110:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):112 -> z
+    109:110:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    111:113:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):112:112 -> z
+    111:113:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    114:115:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):113:113 -> z
+    114:115:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    116:117:int de.stryi.uhrzeitansage.model.AnnouncementRule.getIntervalMinutes():14:14 -> z
+    116:117:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):113 -> z
+    116:117:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    118:120:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):113:113 -> z
+    118:120:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    121:122:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):114:114 -> z
+    121:122:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    123:124:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getSpeechPattern():15:15 -> z
+    123:124:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):114 -> z
+    123:124:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    125:127:org.json.JSONObject de.stryi.uhrzeitansage.data.RuleRepository.ruleToJsonObject(de.stryi.uhrzeitansage.model.AnnouncementRule):114:114 -> z
+    125:127:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55 -> z
+    128:131:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):55:55 -> z
+    132:153:void de.stryi.uhrzeitansage.data.RuleRepository.saveRules(java.util.List):57:57 -> z
 androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory -> yo1:
 # {"id":"sourceFile","fileName":"ViewModelProvider.android.kt"}
     android.app.Application application -> b
@@ -197483,7 +197483,7 @@ de.stryi.uhrzeitansage.scheduler.AnnouncementReceiver -> de.stryi.uhrzeitansage.
     260:266:void onReceive(android.content.Context,android.content.Intent):37 -> onReceive
     267:274:void speakTimeAndFinish(android.content.Context,int,int,int,android.os.PowerManager$WakeLock,android.content.BroadcastReceiver$PendingResult):68:68 -> onReceive
     267:274:void onReceive(android.content.Context,android.content.Intent):37 -> onReceive
-    275:286:float de.stryi.uhrzeitansage.data.RuleRepository.getVolume():19:19 -> onReceive
+    275:286:float de.stryi.uhrzeitansage.data.RuleRepository.getVolume():20:20 -> onReceive
     275:286:void speakTimeAndFinish(android.content.Context,int,int,int,android.os.PowerManager$WakeLock,android.content.BroadcastReceiver$PendingResult):70 -> onReceive
     275:286:void onReceive(android.content.Context,android.content.Intent):37 -> onReceive
     287:288:void speakTimeAndFinish(android.content.Context,int,int,int,android.os.PowerManager$WakeLock,android.content.BroadcastReceiver$PendingResult):71:71 -> onReceive
@@ -200182,34 +200182,34 @@ de.stryi.uhrzeitansage.ui.AddEditRuleDialogKt$$ExternalSyntheticLambda32 -> b3:
     239:243:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68:68 -> a
     239:243:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     239:243:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
-    244:247:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):65:65 -> a
+    244:247:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):72:72 -> a
     244:247:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68 -> a
     244:247:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     244:247:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
-    248:252:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):156:156 -> a
+    248:252:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):164:164 -> a
     248:252:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68 -> a
     248:252:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     248:252:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
-    253:269:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):157:157 -> a
+    253:269:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):165:165 -> a
     253:269:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68 -> a
     253:269:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     253:269:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
     270:271:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getId():6:6 -> a
-    270:271:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):65 -> a
+    270:271:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):72 -> a
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     270:271:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68 -> a
     270:271:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     270:271:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
     272:277:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> a
-    272:277:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):65 -> a
+    272:277:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):72 -> a
     272:277:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68 -> a
     272:277:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     272:277:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
-    278:281:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):157:157 -> a
+    278:281:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):165:165 -> a
     278:281:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68 -> a
     278:281:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     278:281:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
-    282:284:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):66:66 -> a
+    282:284:void de.stryi.uhrzeitansage.data.RuleRepository.deleteRule(java.lang.String):73:73 -> a
     282:284:void de.stryi.uhrzeitansage.ui.MainViewModel.deleteRule(java.lang.String):68 -> a
     282:284:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$81$lambda$76$lambda$75$lambda$74(de.stryi.uhrzeitansage.ui.MainViewModel,de.stryi.uhrzeitansage.model.AnnouncementRule,androidx.compose.runtime.MutableState):427 -> a
     282:284:java.lang.Object AddEditRuleDialogKt$$ExternalSyntheticLambda32.invoke():0 -> a
@@ -202175,11 +202175,11 @@ de.stryi.uhrzeitansage.ui.MainScreenKt$$ExternalSyntheticLambda2 -> ik0:
     59:63:void de.stryi.uhrzeitansage.ui.MainViewModel.setVolume(float):52:52 -> k
     59:63:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$70$lambda$69$lambda$55$lambda$54$lambda$51$lambda$50(de.stryi.uhrzeitansage.ui.MainViewModel,float):311 -> k
     59:63:java.lang.Object MainScreenKt$$ExternalSyntheticLambda2.invoke(java.lang.Object):0 -> k
-    64:67:void de.stryi.uhrzeitansage.data.RuleRepository.setVolume(float):23:23 -> k
+    64:67:void de.stryi.uhrzeitansage.data.RuleRepository.setVolume(float):24:24 -> k
     64:67:void de.stryi.uhrzeitansage.ui.MainViewModel.setVolume(float):52 -> k
     64:67:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$70$lambda$69$lambda$55$lambda$54$lambda$51$lambda$50(de.stryi.uhrzeitansage.ui.MainViewModel,float):311 -> k
     64:67:java.lang.Object MainScreenKt$$ExternalSyntheticLambda2.invoke(java.lang.Object):0 -> k
-    68:85:void de.stryi.uhrzeitansage.data.RuleRepository.setVolume(float):24:24 -> k
+    68:85:void de.stryi.uhrzeitansage.data.RuleRepository.setVolume(float):25:25 -> k
     68:85:void de.stryi.uhrzeitansage.ui.MainViewModel.setVolume(float):52 -> k
     68:85:kotlin.Unit de.stryi.uhrzeitansage.ui.MainScreenKt.MainScreen$lambda$70$lambda$69$lambda$55$lambda$54$lambda$51$lambda$50(de.stryi.uhrzeitansage.ui.MainViewModel,float):311 -> k
     68:85:java.lang.Object MainScreenKt$$ExternalSyntheticLambda2.invoke(java.lang.Object):0 -> k
@@ -203616,54 +203616,54 @@ de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$2$1 -> jk0:
     18:22:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73:73 -> a
     18:22:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     18:22:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
-    23:26:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):70:70 -> a
+    23:26:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):77:77 -> a
     23:26:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     23:26:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     23:26:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
-    27:35:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):159:159 -> a
+    27:35:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):167:167 -> a
     27:35:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     27:35:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     27:35:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
-    36:49:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):160:160 -> a
+    36:49:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):168:168 -> a
     36:49:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     36:49:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     36:49:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
-    50:51:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):161:161 -> a
+    50:51:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):169:169 -> a
     50:51:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     50:51:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     50:51:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     52:53:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getId():6:6 -> a
-    52:53:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):71 -> a
+    52:53:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):78 -> a
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     52:53:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     52:53:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     52:53:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     54:59:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> a
-    54:59:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):71 -> a
+    54:59:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):78 -> a
     54:59:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     54:59:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     54:59:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     60:63:boolean de.stryi.uhrzeitansage.model.AnnouncementRule.getEnabled():8:8 -> a
-    60:63:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):71 -> a
+    60:63:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):78 -> a
     60:63:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     60:63:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     60:63:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     64:81:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.model.AnnouncementRule.copy$default(de.stryi.uhrzeitansage.model.AnnouncementRule,java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String,int,java.lang.Object):0:0 -> a
-    64:81:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):71 -> a
+    64:81:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):78 -> a
     64:81:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     64:81:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     64:81:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     82:99:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.model.AnnouncementRule.copy(java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String):0:0 -> a
     82:99:de.stryi.uhrzeitansage.model.AnnouncementRule de.stryi.uhrzeitansage.model.AnnouncementRule.copy$default(de.stryi.uhrzeitansage.model.AnnouncementRule,java.lang.String,java.lang.String,boolean,java.util.Set,int,int,int,int,int,java.lang.String,int,java.lang.Object):0 -> a
-    82:99:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):71 -> a
+    82:99:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):78 -> a
     82:99:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     82:99:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     82:99:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
-    100:103:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):161:161 -> a
+    100:103:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):169:169 -> a
     100:103:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     100:103:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     100:103:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
-    104:106:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):73:73 -> a
+    104:106:void de.stryi.uhrzeitansage.data.RuleRepository.toggleRule(java.lang.String):80:80 -> a
     104:106:void de.stryi.uhrzeitansage.ui.MainViewModel.toggleRule(java.lang.String):73 -> a
     104:106:void de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
     104:106:java.lang.Object de.stryi.uhrzeitansage.ui.MainScreenKt$MainScreen$5$1$5$1$2$1$1.invoke():399 -> a
@@ -203776,7 +203776,7 @@ de.stryi.uhrzeitansage.ui.MainViewModel -> lk0:
     65:69:kotlinx.coroutines.flow.StateFlow kotlinx.coroutines.flow.FlowKt.asStateFlow(kotlinx.coroutines.flow.MutableStateFlow):1 -> <init>
     65:69:void <init>(android.app.Application):32 -> <init>
     70:71:void <init>(android.app.Application):32:32 -> <init>
-    72:81:float de.stryi.uhrzeitansage.data.RuleRepository.getVolume():19:19 -> <init>
+    72:81:float de.stryi.uhrzeitansage.data.RuleRepository.getVolume():20:20 -> <init>
     72:81:void <init>(android.app.Application):35 -> <init>
     82:86:void <init>(android.app.Application):35:35 -> <init>
     87:89:void kotlinx.coroutines.flow.StateFlowImpl.setValue(java.lang.Object):321:321 -> <init>
@@ -203867,27 +203867,27 @@ de.stryi.uhrzeitansage.ui.MainViewModel -> lk0:
     21:24:void loadRules():59:59 -> e
     1:5:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63:63 -> f
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lub;)V"}
-    6:9:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):54:54 -> f
+    6:9:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):61:61 -> f
     6:9:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
     10:14:java.util.List kotlin.collections.CollectionsKt___CollectionsKt.toMutableList(java.util.Collection):1349:1349 -> f
-    10:14:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):54 -> f
+    10:14:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):61 -> f
     10:14:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
-    15:28:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):150:150 -> f
+    15:28:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):158:158 -> f
     15:28:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
-    29:30:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):151:151 -> f
+    29:30:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):159:159 -> f
     29:30:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
     31:34:java.lang.String de.stryi.uhrzeitansage.model.AnnouncementRule.getId():6:6 -> f
-    31:34:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):55 -> f
+    31:34:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):62 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     31:34:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
     35:46:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
-    35:46:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):55 -> f
+    35:46:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):62 -> f
     35:46:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
-    47:50:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):57:57 -> f
+    47:50:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):64:64 -> f
     47:50:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
-    51:53:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):59:59 -> f
+    51:53:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):66:66 -> f
     51:53:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
-    54:56:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):61:61 -> f
+    54:56:void de.stryi.uhrzeitansage.data.RuleRepository.saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):68:68 -> f
     54:56:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):63 -> f
     57:60:void saveRule(de.stryi.uhrzeitansage.model.AnnouncementRule):64:64 -> f
     1:8:java.lang.String getNextAnnouncementTextToSpeak():93:93 -> g

@@ -27,7 +27,7 @@ object TimeFormatter {
                 safePattern.replace("{uhrzeit}", timeSpeech, ignoreCase = true)
             }
             else -> {
-                "$safePattern $timeSpeech"
+                "$safePattern"
             }
         }
     }
